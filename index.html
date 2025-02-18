@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title >Waether App</title>
+    <link rel="icon" type="image/x-icon" href="images/download.jpeg">
+
+    
+    <link rel="stylesheet" href="css.css">
+    <script src="https://kit.fontawesome.com/abd7eebc50.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="weather_container">
+        <div class="topcontainer">
+        <div class="search_section">
+            <input type="search" class="search" placeholder="enter city name" >
+            <button class="search-icon"><i class="fa-solid fa-magnifying-glass" style="color: #666666;"></i></button>
+        </div>
+        <div class="error"><p>Invalid City Name</p></div>
+    </div>
+        <div class="weather">
+           <div class="row1">
+            <img class="status" src="images/mist.png">
+            <h1 class="degree">25°C</h1>
+            <h2 class="city">New york</h2>
+           </div>
+           <div class="row2">
+                <div class="humidity">
+                    <div class="col">
+                        <img src="images/humidity.png">
+                    </div>
+                    <div class="col">
+                        <h4 class="humidity_percent">80%</h4>
+                        <p >Humidity</p>
+                    </div>
+                </div>
+                <div class="wind">
+                    <div class="col">
+                        <img src="images/wind.png">
+                    </div>
+                    <div class="col txt">
+                        <h4 class="Wind_Speed">90Km\h</h4>
+                        <p >Wind Speed</p>
+                    </div>
+                     
+                   
+                </div>
+           </div>
+
+        </div>
+
+
+
+
+    </div>
+    <script src="js.js"></script>
+</body>
+</html>
